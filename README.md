@@ -96,7 +96,7 @@
 
 <p align="center">
 
-<strong><em>"No one is born strong – we become strong."</em></strong>
+<strong><em>"Even a single step can change your life."</em></strong>
 
 </p>
 
